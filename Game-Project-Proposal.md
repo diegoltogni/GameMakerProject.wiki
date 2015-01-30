@@ -28,3 +28,11 @@
 - Associated sound to good and bad emojis.
 
 ## Team Organization
+
+## Tracking and Quality Measurement Plan
+- During the process of developing the game, team members will review the game during meetings.
+- Each team member will evaluate the work done by other team members as the game is being made.
+- Evaluations from outside the group will be considered.
+- The team will discuss the deadlines at the weekly meetings and assign work to each team member accordingly.
+- The team members will report their current stage of the development process and will collectively make sure that every iteration will be delivered on time.
+- Team members will report any member who does not make a satisfying effort to deliver the project on time.

@@ -28,6 +28,19 @@
 - Associated sound to good and bad emojis.
 
 ## Team Organization
+### Team Members
+- Diego Leal Togni
+- Mengyu Hu
+
+### Responsibilities
+- Respect the due date of the deliverables.
+- Keep in touch with the team members to schedule meetings to discuss the game development.
+- Be proactive and always try to help the other teammates.
+- All team members are responsible for the whole game, there is no division of responsibilities.
+
+### Roles
+- All the team member are responsible for the game, the roles are the same for each one.
+
 ## Risk Management Plan
 - Risks will be measured using the following four criteria: Analysis, Probability, Seriousness, and Predictability. The analysis portion of the risk will be measured on a a scale from 1-100, with the higher the number being the more serious risk. The probability aspect will be measured on a scale from 1-5 with the higher number being the higher the probability on that risk occurring. Seriousness will also be measured on a scale from 1-5 with the higher number being that the consequences of the risk could jeopardize the project’s chance of success. Predictability will be measured on a scale from 1-5, where the higher the number being a risk that is hard for the team to predict ahead of time.
 

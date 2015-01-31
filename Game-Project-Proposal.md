@@ -1,9 +1,9 @@
 # Game Project Proposal
 ## Problem Definition
 ### Game Definition
-- Gabriel is a 17 years guy and he's very interested in Rebecca, a very gorgeous girl from his high school. However he's very shy and usually he speaks with her by text messages through his cellphone. Based on that story, the game consist on a cellphone flying from the left to the right of the screen and the goal is catch the emojis that appear on the screens. The emojis that the player catches are the emojis that the guy will send to the girl, so the goal is only pick the emojis that represent good stuff. 
-- The player only control te vertical position of the cellphone and the cellphone is always falling, so the player has to press the key to make the cellphone go up an release to make the cellphone go down. In summary, is a side-scrolling endless runner game which your goal is catch the good emojis controlling the vertical position of the cellphone using a one-touch system.
-- If the player score enough points, he makes the girl happy and unlocks new emojis to play with. Different emojis required different points and there is a kind of a market where you can spend your points and buy new emojis. For each bad emoji the user catch during the game he loses points and/or time, and the game ends when he has no more time.
+- Gabriel is a 17 year old guy and he's very interested in Olivia, a very gorgeous girl from his high school. However he's very shy and usually he speaks with her by text messages through his cellphone. Based on that story, the game consist on a cellphone flying from the left to the right of the screen and the goal is to catch the emojis that appear on the screens. The emojis that the player catches are the emojis that the guy will send to the girl, so the goal is only to pick the emojis that represents good stuff. 
+- The player only controls the vertical position of the cellphone and the cellphone is always falling, so the player has to press the key to make the cellphone go up and release to make the cellphone go down. In summary, it is a side-scrolling endless runner game which the player's goal is to catch the good emojis controlling the vertical position of the cellphone using a one-touch system.
+- If the player scores enough points, he makes the girl happy and unlocks new emojis to play with. Different emojis required different points and there is a kind of a market where you can spend your points and buy new emojis. For each bad emoji the user catches during the game he loses points and/or time, and the game ends when he has no more time.
 
 ### Smaller Problem Definition
 - The emojis should appear randomly on the screen.
@@ -51,4 +51,27 @@
 - The GitHub platform can be used too as a communication method.
 
 ## Resources
- 
+### Tools
+- The project will be available online at GitHub. The Git repository hosting service will be used to work in a collaborated way.
+
+### Game Engine
+- Initially we will use Game Maker Studio as the game engine. Use a game engine that we can develop a mobile platform instead of Windows is under consideration.
+
+### Softwares
+- GNU Image Manipulation Program (GIMP) for image editing and creating.
+- Initially we will use GameMaker Studio 1.4. We are considering use GameSalad or cocos2d-x to develop for mobile devices.
+- GML (Game Maker language) is the programming language used on GameMaker Studio.
+
+### Hardware
+- The game will be developed on the lab machines and on a virtual machine on a Mac laptop.
+- If we develop for mobile, we will use one iPhone 4S and one Android divide to test the game.
+
+## Project Plan and Schedule
+
+## Risk Management Plan
+- Virus on the system with the machine.
+- The machine with the project malfunctions.
+- One of the team members drops the course.
+- One of the team members be unable to work on the project during certain amount of time because any reason.
+- Not enough time to finish the all the features.
+- 

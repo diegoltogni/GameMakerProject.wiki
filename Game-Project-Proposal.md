@@ -69,9 +69,22 @@
 ## Project Plan and Schedule
 
 ## Risk Management Plan
-- Virus on the system with the machine.
+To manage the risks they will be evaluated considering the occurrence possibility (Probability) and the seriousness of the consequence on the project success (Impact). For those variables are assigned values from 0 to 5, being 0 low probability/impact and 5 high probability/impact. Furthermore, we need to indicate the effect on the project, plan how to avoid the risk and how to act if it happens.
+
+Risk definition|Probability|Impact|Effect|How to avoid|How to deal with
+
+Risk definition
+Probability (occurrence possibility)
+Impact on the project success (Seriousness of the consequence)
+Effect on the project
+How to avoid the risk
+How to act if it happens
+
 - The machine with the project malfunctions.
 - One of the team members drops the course.
 - One of the team members be unable to work on the project during certain amount of time because any reason.
 - Not enough time to finish the all the features.
-- 
+- Do not find the some expected feature on the game engine.
+- Communication problems.
+- Accidentally delete the code or make any bad modification and save.
+- Changes on the project design.

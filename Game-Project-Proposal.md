@@ -88,3 +88,9 @@ How to act if it happens
 - Communication problems.
 - Accidentally delete the code or make any bad modification and save.
 - Changes on the project design.
+
+## Project tracking and quality measurement plan
+- We will use branch to manage the process of developing, as branch is the key feature why we choose github.
+- Every team member will have a branch, then we will have a test branch. Each team member test on their own branch, then merge it to the test branch, then team member will test the test branch, after all test has past, we will merge it to the master branch.
+- Each team member should follow the schedule and if any team member has any problem, he should report to team members.
+- Schedule should be tentative and may change as we develop, in case requirements change or other accidents happen. 

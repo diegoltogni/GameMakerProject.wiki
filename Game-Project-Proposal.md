@@ -67,6 +67,10 @@
 - If we develop for mobile, we will use one iPhone 4S and one Android divide to test the game.
 
 ## Project Plan and Schedule
+- Deliverable and Deadline:
+    - March 9th, 2014, Submission and presentation of iteration #1.
+    - April 6th, 2014, Submission and presentation of iteration #2.
+    - April 27th, 2014, Submission and presentation of final project, include all the documentation and implementation.
 - Integration plan:
     - The game will be integrated as it develop, since we will implement the demo on game maker, and it's a proprietary tool.
     - Each team member will have it's own branch and when we merge it to the public branch, if there is any questions, team member will have a meeting and resolve those issues.

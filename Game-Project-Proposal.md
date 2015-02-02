@@ -67,6 +67,9 @@
 - If we develop for mobile, we will use one iPhone 4S and one Android divide to test the game.
 
 ## Project Plan and Schedule
+- Integration plan:
+    - The game will be integrated as it develop, since we will implement the demo on game maker, and it's a proprietary tool.
+    - Each team member will have it's own branch and when we merge it to the public branch, if there is any questions, team member will have a meeting and resolve those issues.
 
 ## Risk Management Plan
 To manage the risks they will be evaluated considering the occurrence possibility (Probability) and the seriousness of the consequence on the project success (Impact). For those variables are assigned values from 0 to 5, being 0 low probability/impact and 5 high probability/impact. Furthermore, we need to indicate the effect on the project, plan how to avoid the risk and how to act if it happens.

@@ -68,7 +68,10 @@
 
 ## Project Plan and Schedule
 - Milestones and Schedules:
-| |Task Name | Duration | Start | Finish |
+
+|    |Task Name | Duration | Start | Finish |
+|----|----------|----------|-------|--------|
+| 1 | Iteration #1 | 15 days | Wed 2/17/14 | Mon 3/9/14 |
 - Deliverable and Deadline:
     - March 9th, 2014, Submission and presentation of iteration #1.
     - April 6th, 2014, Submission and presentation of iteration #2.

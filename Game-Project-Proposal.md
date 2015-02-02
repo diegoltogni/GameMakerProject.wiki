@@ -64,9 +64,11 @@
 
 ### Hardware
 - The game will be developed on the lab machines and on a virtual machine on a Mac laptop.
-- If we develop for mobile, we will use one iPhone 4S and one Android divide to test the game.
+- If we develop for mobile, we will use one iPhone 4S and one Android device to test the game.
 
 ## Project Plan and Schedule
+- Milestones and Schedules:
+| |Task Name | Duration | Start | Finish |
 - Deliverable and Deadline:
     - March 9th, 2014, Submission and presentation of iteration #1.
     - April 6th, 2014, Submission and presentation of iteration #2.

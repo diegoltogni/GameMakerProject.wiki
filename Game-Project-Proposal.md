@@ -71,7 +71,10 @@
 
 |    |Task Name | Duration | Start | Finish |
 |----|----------|----------|-------|--------|
-| 1 | Iteration #1 | 15 days | Wed 2/17/14 | Mon 3/9/14 |
+| 1 | Iteration #1 | 15 days | Tue 2/16/14 | Thu 3/10/14 |
+| 2 | Requirements | 5 days | Tue 2/16/14 | Sat 2/21/14 |
+| 3 | Design | 5 days | Sat 2/21/14 | Thu 2/26/14 |
+| 4 | Implementation | 8 days | Thu 2/26/14 | Fri 3/6/14 |
 - Deliverable and Deadline:
     - March 9th, 2014, Submission and presentation of iteration #1.
     - April 6th, 2014, Submission and presentation of iteration #2.

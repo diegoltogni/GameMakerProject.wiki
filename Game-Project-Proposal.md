@@ -74,7 +74,9 @@
 ## Risk Management Plan
 To manage the risks they will be evaluated considering the occurrence possibility (Probability) and the seriousness of the consequence on the project success (Impact). For those variables are assigned values from 0 to 5, being 0 low probability/impact and 5 high probability/impact. Furthermore, we need to indicate the effect on the project, plan how to avoid the risk and how to act if it happens.
 
-Risk definition|Probability|Impact|Effect|How to avoid|How to deal with
+| Risk definition | Probability | Impact | Effect | How to avoid | How to deal with |
+| --------------- | :---------: | :----: | ------ | ------------ | ---------------- |
+| Get the game project stuck inside a damaged machine | 1 | 5 | We won't be able to proceed the game project | Keep copy of the code in the cloud and in different storage devices | Start the project from the beginning |
 
 Risk definition
 Probability (occurrence possibility)

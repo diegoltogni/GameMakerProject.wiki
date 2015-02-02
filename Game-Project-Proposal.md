@@ -53,6 +53,12 @@
 ## Resources
 ### Tools
 - The project will be available online at GitHub. The Git repository hosting service will be used to work in a collaborated way.
+- Use git as the version control system.
+- Use github as the source hosting site.
+- Our game binary maybe will host on website which can be downloaded by user.
+- Android Studio and Emulator will be used for testing on virtual environmental for Android Version of this game.
+- Xcode and Emulator will be used for testing on virtual environmental for iPhone version of this game.
+
 
 ### Game Engine
 - Initially we will use Game Maker Studio as the game engine. Use a game engine that we can develop a mobile platform instead of Windows is under consideration.

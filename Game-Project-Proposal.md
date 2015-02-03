@@ -76,7 +76,7 @@
 ## Project Plan and Schedule
 - Milestones and Schedules:
 [[images/Schedule_DueDates.png]]
-[[images/Schedule_DueDates copy.png]]
+[[images/Schedule_DueDates2.png]]
 [[images/Schedule_GanttChart.png]]
 
 |    |Task Name | Duration | Start | Finish |

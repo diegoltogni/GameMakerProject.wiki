@@ -106,7 +106,7 @@
 To manage the risks they will be evaluated considering the occurrence possibility (Probability) and the seriousness of the consequence on the project success (Impact). For those variables are assigned values from 0 to 5, being 0 low probability/impact and 5 high probability/impact. Furthermore, we need to indicate the effect on the project, plan how to avoid the risk and how to act if it happens.
 
 | Risk definition | Probability | Impact | Effect | How to avoid | How to deal with |
-| --------------- | :---------: | :----: | ------ | ------------ | ---------------- |
+| --------------- | :----: | :----: | ------ | ------------ | ----------- |
 | Get the game project stuck inside a damaged machine | 1 | 5 | We won't be able to proceed the game project | Keep copy of the code in the cloud and in different storage devices | Start the project from the beginning |
 | The machine with the project malfunctions | 2 | 3 | We have to change our development machine | check the status of the machine, and avoid using a public machine, use a separate system account for developing| Change the developing machine and fix the machine |
 | One of the team members drops the course | 1 | 5 | It may cause the team can't complete the project | Keep in touch with each team member and help team members | Ask instructor for solution or help, if can't find any help, discuss with team members and reconfigure the responsibility of the project |

@@ -67,6 +67,7 @@
 - GNU Image Manipulation Program (GIMP) for image editing and creating.
 - Initially we will use GameMaker Studio 1.4. We are considering use GameSalad or cocos2d-x to develop for mobile devices.
 - GML (Game Maker language) is the programming language used on GameMaker Studio.
+- C++ and Lua will be the programming language used if develop on mobile.
 
 ### Hardware
 - The game will be developed on the lab machines and on a virtual machine on a Mac laptop.
@@ -119,13 +120,16 @@ How to act if it happens
 - One of the team members drops the course.
 - One of the team members be unable to work on the project during certain amount of time because any reason.
 - Not enough time to finish the all the features.
-- Do not find the some expected feature on the game engine.
+- Did not find the some expected feature on the game engine.
 - Communication problems.
 - Accidentally delete the code or make any bad modification and save.
 - Changes on the project design.
+- Unable to implement the game features because of the limitation of experience and unfamiliar with tools. 
 
 ## Project tracking and quality measurement plan
 - We will use branch to manage the process of developing, as branch is the key feature why we choose github.
 - Every team member will have a branch, then we will have a test branch. Each team member test on their own branch, then merge it to the test branch, then team member will test the test branch, after all test has past, we will merge it to the master branch.
 - Each team member should follow the schedule and if any team member has any problem, he should report to team members.
 - Schedule should be tentative and may change as we develop, in case requirements change or other accidents happen. 
+- Every team member should report their status of development, to ensure the game can be delivered on time.
+- Evaluation from outside the team will be considered.

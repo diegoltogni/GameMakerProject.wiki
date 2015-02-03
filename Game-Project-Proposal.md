@@ -111,10 +111,9 @@ To manage the risks they will be evaluated considering the occurrence possibilit
 | The machine with the project malfunctions | 2 | 3 | We have to change our development machine | check the status of the machine, and avoid using a public machine, use a separate system account for developing| Change the developing machine and fix the machine |
 | One of the team members drops the course | 1 | 5 | It may cause the team can't complete the project | Keep in touch with each team member and help team members | Ask instructor for solution or help, if can't find any help, discuss with team members and reconfigure the responsibility of the project |
 | One of the team members be unable to work on the project during certain amount of time because any reason | 2 | 5 | It will slow down the process of development | Keep in touch with team members, give help to team members if necessary | Team will have a meeting, and help to finish the work |
-| Not enough time to finish the all the features | 
-- Did not find the some expected feature on the game engine.
-- Communication problems.
-- Accidentally delete the code or make any bad modification and save.
+| Not enough time to finish the all the features | 3 | 5 | Unable to delivery all the features on time | Follow the schedule on time, keep in touch with team members and watch the development process | Team will have meeting and try to catch up the process |
+| Did not find the some expected feature on the game engine | 3 | 4 | Unable to delivery some feature | Before choose game engine, evaluate it carefully | Try to delete some unnecessary features and discuss with team member |
+| Accidentally delete the code or make any bad modification and save | 3 | 5 | Time will be wasted, and we have to redo the implementation | Be familiar with git and make use it completely, share experience with team members, backup the code as we develop | Try to revert it use git, if unable to revert it, do try to manually delete it and redo it | 
 - Changes on the project design.
 - Unable to implement the game features because of the limitation of experience and unfamiliar with tools. 
 

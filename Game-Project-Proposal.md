@@ -114,8 +114,9 @@ To manage the risks they will be evaluated considering the occurrence possibilit
 | Not enough time to finish the all the features | 3 | 5 | Unable to delivery all the features on time | Follow the schedule on time, keep in touch with team members and watch the development process | Team will have meeting and try to catch up the process |
 | Did not find the some expected feature on the game engine | 3 | 4 | Unable to delivery some feature | Before choose game engine, evaluate it carefully | Try to delete some unnecessary features and discuss with team member |
 | Accidentally delete the code or make any bad modification and save | 3 | 5 | Time will be wasted, and we have to redo the implementation | Be familiar with git and make use it completely, share experience with team members, backup the code as we develop | Try to revert it use git, if unable to revert it, do try to manually delete it and redo it | 
-- Changes on the project design.
-- Unable to implement the game features because of the limitation of experience and unfamiliar with tools. 
+| Changes on the project design | 5 | 5 | Design is the fundamental part of the project, once the design have changed, we have to redo everything | Think about everything once we have start the implementation, and make the project well organized, so if the design changed, we won't need to start over | Try avoid redo everything, even if we have to add many code, don't touch the code we already have |
+| Unable to implement the game features because of the limitation of experience and unfamiliar with tools | 3 | 3 | delivery poor quality product | read the documentation of the tools carefully, seek help from team member or anyone your can ask to get help about the tools | team will peer review the code, and see what can be improved |
+| Game lacks balance | 4 | 5 | the game will be not fun enough to attract player | think it first on the design stage, and follow the documentation, don't change it by oneself's flavor | Redo that part and have meets with team members to discuss the solution |  
 
 ## Project tracking and quality measurement plan
 - We will use branch to manage the process of developing, as branch is the key feature why we choose github.

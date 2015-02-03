@@ -108,18 +108,10 @@ To manage the risks they will be evaluated considering the occurrence possibilit
 | Risk definition | Probability | Impact | Effect | How to avoid | How to deal with |
 | --------------- | :---------: | :----: | ------ | ------------ | ---------------- |
 | Get the game project stuck inside a damaged machine | 1 | 5 | We won't be able to proceed the game project | Keep copy of the code in the cloud and in different storage devices | Start the project from the beginning |
-
-Risk definition
-Probability (occurrence possibility)
-Impact on the project success (Seriousness of the consequence)
-Effect on the project
-How to avoid the risk
-How to act if it happens
-
-- The machine with the project malfunctions.
-- One of the team members drops the course.
-- One of the team members be unable to work on the project during certain amount of time because any reason.
-- Not enough time to finish the all the features.
+| The machine with the project malfunctions | 2 | 3 | We have to change our development machine | check the status of the machine, and avoid using a public machine, use a separate system account for developing| Change the developing machine and fix the machine |
+| One of the team members drops the course | 1 | 5 | It may cause the team can't complete the project | Keep in touch with each team member and help team members | Ask instructor for solution or help, if can't find any help, discuss with team members and reconfigure the responsibility of the project |
+| One of the team members be unable to work on the project during certain amount of time because any reason | 2 | 5 | It will slow down the process of development | Keep in touch with team members, give help to team members if necessary | Team will have a meeting, and help to finish the work |
+| Not enough time to finish the all the features | 
 - Did not find the some expected feature on the game engine.
 - Communication problems.
 - Accidentally delete the code or make any bad modification and save.

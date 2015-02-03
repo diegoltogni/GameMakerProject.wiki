@@ -75,31 +75,16 @@
 
 ## Project Plan and Schedule
 - Milestones and Schedules:
-[[images/Schedule_DueDates.png]]
-[[images/Schedule_GanttChart.png]]
 
-|    |Task Name | Duration | Start | Finish |
-|----|----------|----------|-------|--------|
-| 1 | Iteration #1 | 15 days | Tue 2/16/14 | Tue 3/10/14 |
-| 2 | Requirements | 5 days | Tue 2/16/14 | Sat 2/21/14 |
-| 3 | Design | 5 days | Sat 2/21/14 | Thu 2/26/14 |
-| 4 | Implementation | 8 days | Thu 2/26/14 | Fri 3/6/14 |
-| 5 | Test | 4 days | Fri 3/6/14 | Tue 3/10/14 |
-| 6 | Iteration #2 | 21 days | Tue 3/10/14 | Tue 3/31/14 |
-| 7 | Requirements | 3 days | Tue 3/10/14 | Fri 3/13/14 |
-| 8 | Design | 3 days | Fri 3/13/14 | Mon 3/16/14 |
-| 9 | Implementation | 10 days | Mon 3/16/14 | Thu 3/26/14 |
-| 10 | Test | 5 days | Thu 3/26/14 | Tue 3/31/14 | 
-| 11 | Final Iteration | 18 days | Wed 4/1/14 | Sat 4/18/14 |
-| 12 | Bug fix and completion | 6 days | Wed 4/1/14 | Mon 4/6/14 |
-| 13 | Testing | 4 days | Tue 4/7/14 | Sat 4/11/14 |
-| 14 | Documentation completion | 2 days | Sat 4/11/14 | Mon 4/13/14 |
-| 15 | Team reports | 3 days | Tue 4/14/14 | Thu 4/16/14 |
-| 16 | Individual report | 3 days | Thu 4/16/14 | Sat 4/18/14 | 
+[[images/Schedule_GanttChart.png]]
+The "smiles" are the breaks we have during the semester.
+
+[[images/Schedule_DueDates.png]]
+
 - Deliverable and Deadline:
-    - March 9th, 2014, Submission and presentation of iteration #1.
-    - March 31st, 2014, Submission and presentation of iteration #2.
-    - April 18th, 2014, Submission and presentation of final project, include all the documentation and implementation.
+    - February 25th, delivery of the 1st version of the game, including that basics of the game.
+    - March 30th, delivery of the 2nd version of the game, including the emoji market.
+    - April 29th, submission and presentation of the final project, include all the documentation and the final version of the game.
 - Integration plan:
     - The game will be integrated as it develop, since we will implement the demo on game maker, and it's a proprietary tool.
     - Each team member will have it's own branch and when we merge it to the public branch, if there is any questions, team member will have a meeting and resolve those issues.
@@ -107,18 +92,18 @@
 ## Risk Management Plan
 To manage the risks they will be evaluated considering the occurrence possibility (Probability) and the seriousness of the consequence on the project success (Impact). For those variables are assigned values from 0 to 5, being 0 low probability/impact and 5 high probability/impact. Furthermore, we need to indicate the effect on the project, plan how to avoid the risk and how to act if it happens.
 
-| Risk definition | Probability | Impact | Effect | How to avoid | How to deal with |
-| --------------- | :----: | :----: | ------ | ------------ | ----------- |
+| Risk definition | Prob. | Impact | Effect | How to avoid | How to deal with |
+| --------------- | :---: | :----: | ------ | ------------ | ---------------- |
 | Get the game project stuck inside a damaged machine | 1 | 5 | We won't be able to proceed the game project | Keep copy of the code in the cloud and in different storage devices | Start the project from the beginning |
-| The machine with the project malfunctions | 2 | 3 | We have to change our development machine | check the status of the machine, and avoid using a public machine, use a separate system account for developing| Change the developing machine and fix the machine |
-| One of the team members drops the course | 1 | 5 | It may cause the team can't complete the project | Keep in touch with each team member and help team members | Ask instructor for solution or help, if can't find any help, discuss with team members and reconfigure the responsibility of the project |
-| One of the team members be unable to work on the project during certain amount of time because any reason | 2 | 5 | It will slow down the process of development | Keep in touch with team members, give help to team members if necessary | Team will have a meeting, and help to finish the work |
-| Not enough time to finish the all the features | 3 | 5 | Unable to delivery all the features on time | Follow the schedule on time, keep in touch with team members and watch the development process | Team will have meeting and try to catch up the process |
+| The machine with the project malfunctions | 2 | 3 | We have to change our development machine | Check the status of the machine, and avoid using a public machine, use a separated system for developing| Change the developing machine and fix the machine |
+| One of the team members drops the course | 1 | 4 | It may cause overload of tasks | Keep in touch with each team member and help them | Ask instructor for solution or help, if can't find any help, discuss with team members and reconfigure the responsibility of the project |
+| One of the team members be unable to work on the project during certain amount of time because any reason | 3 | 3 | It will slow down the process of development | Keep in touch with team members, give help to team members if necessary | Team will help to finish the work and the member can start doing the tasks earlier if it's a predictable missing |
+| Not enough time to finish the all the features | 4 | 2 | Unable to delivery all the features on time | Follow the schedule on time, keep in touch with team members and watch the development process | Team will have meeting and try to catch up the process |
 | Did not find the some expected feature on the game engine | 3 | 4 | Unable to delivery some feature | Before choose game engine, evaluate it carefully | Try to delete some unnecessary features and discuss with team member |
-| Accidentally delete the code or make any bad modification and save | 3 | 5 | Time will be wasted, and we have to redo the implementation | Be familiar with git and make use it completely, share experience with team members, backup the code as we develop | Try to revert it use git, if unable to revert it, do try to manually delete it and redo it | 
-| Changes on the project design | 5 | 5 | Design is the fundamental part of the project, once the design have changed, we have to redo everything | Think about everything once we have start the implementation, and make the project well organized, so if the design changed, we won't need to start over | Try avoid redo everything, even if we have to add many code, don't touch the code we already have |
-| Unable to implement the game features because of the limitation of experience and unfamiliar with tools | 3 | 3 | delivery poor quality product | read the documentation of the tools carefully, seek help from team member or anyone your can ask to get help about the tools | team will peer review the code, and see what can be improved |
-| Game lacks balance | 4 | 5 | the game will be not fun enough to attract player | think it first on the design stage, and follow the documentation, don't change it by oneself's flavor | Redo that part and have meets with team members to discuss the solution |  
+| Accidentally delete the code or make any bad modification and save | 3 | 5 | Time will be wasted, and we have to redo the implementation | Be familiar with git and make use it completely, share experience with team members, backup the code as we develop | Try to revert it using GitHub, if unable to revert it, do try to manually delete it and redo it | 
+| Changes on the project design | 5 | 3 | Design is the fundamental part of the project, once the design have changed, we have to redo everything | Think about everything once we have start the implementation, and make the project well organized, so if the design changed, we won't need to start over | Try avoid redo everything, even if we have to add many code, don't touch the code we already have |
+| Unable to implement the game features because of the limitation of experience and unfamiliar with tools | 3 | 3 | Delivery poor quality product | Read the documentation of the tools carefully, seek help from team member or anyone your can ask to get help about the tools | Team will peer review the code, and see what can be improved |
+| Emoji effects lacks balance | 4 | 5 | The game will be not fun enough to attract player | Think it first on the design stage, and follow the documentation, don't change it by oneself's flavor | Redo that part and have meets with team members to discuss the solution |  
 
 ## Project tracking and quality measurement plan
 - We will use branch to manage the process of developing, as branch is the key feature why we choose github.

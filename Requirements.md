@@ -21,12 +21,15 @@ Our goal is to create an easy to play game for teenagers.
 2.1 Product Perspective
 
 The system is a new self contained system. It is not intend to replace or improve any existing project. The emoji which is an important element of our game, is from Japan, which is explained in appendix. 
+
 2.2 Product Features
 
 This product is a game aimed for user like teenagers. We will have a cartoon style main character walking from left to the right on the screen, and there are emojis is dropping from the top of the screen. The emojis is divided into two kinds, happy and sad. If you catch the happy emoji, the speed of the character will be slow down. If you catch the sad emoji, the speed of the character will be faster. Once the character has reached the rightmost of the screen, the game is over.
+
 2.3 User Classes and Characteristics
 
 This game will have one primary user class, the player. The members of this user class should be anyone who are capable to use a cell phone, and should be able to touch the screen and see the screen clearly. There are no other restricts for playing this game. 
+
 2.4 Operating Environment
 
 The game should operating on an ARM CPU Android 5.0 platform, the user should have at least 100 MB space to install this game, and should have at least 100 MB ram to run this game.

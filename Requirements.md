@@ -53,22 +53,41 @@ The user help file will be shipped with the game itself. And the game help file 
 ## System Features
 
 3.1 System Feature 1
-    3.1.1 Description and Priority
-    3.1.2 Stimulus/Response Sequences
-    3.1.3 Functional Requirements
+
+3.1.1 Description and Priority
+
+3.1.2 Stimulus/Response Sequences
+
+3.1.3 Functional Requirements
 
 ## External Interface Requirements
+
 4.1 User Interfaces
+
 4.2 Hardware Interfaces
+
 4.3 Software Interfaces
+
 4.4 Communication Interfaces
 
 ## Other Non-functional Requirements
+
 5.1 Performance Requirements
-    5.1.1 
-    5.1.2
+
+5.1.1 
+
+5.1.2
+
 5.2 Security Requirements
+
 5.3 Software Quality Attributes
-    5.3.1 Portability
-    5.3.2 Usability
+    
+5.3.1 Portability
+
+We are designed this game for android platform right now, we will consider using java2objc tools to port it to ios platform.
+
+5.3.2 Usability
+
+Usability absolutely is important for our game. We should let the user easyly understand how to play this game. Our target market is teenagers, so the goal of this is to make user feel the same feeling with fall in love with someone.
+
 ## **Appendix A:Glossary**

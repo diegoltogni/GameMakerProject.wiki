@@ -50,3 +50,25 @@ The user help file will be shipped with the game itself. And the game help file 
 
 - Since this is our first time developing a game for android platform, we are not sure will there be any technical issues for us. We will try our best to delivery the game.
 
+## System Features
+
+3.1 System Feature 1
+    3.1.1 Description and Priority
+    3.1.2 Stimulus/Response Sequences
+    3.1.3 Functional Requirements
+
+## External Interface Requirements
+4.1 User Interfaces
+4.2 Hardware Interfaces
+4.3 Software Interfaces
+4.4 Communication Interfaces
+
+## Other Non-functional Requirements
+5.1 Performance Requirements
+    5.1.1 
+    5.1.2
+5.2 Security Requirements
+5.3 Software Quality Attributes
+    5.3.1 Portability
+    5.3.2 Usability
+## **Appendix A:Glossary**

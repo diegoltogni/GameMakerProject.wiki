@@ -80,7 +80,7 @@ Once the user have touched on the emoji, the emoji should disappear and the spee
 
 5.1.2
 
-5.2 Security Requirements
+**5.2 Security Requirements**
 
 **5.3 Software Quality Attributes**
     

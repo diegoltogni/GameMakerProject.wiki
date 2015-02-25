@@ -72,15 +72,17 @@ The user help file will be shipped with the game itself. And the game help file 
 
 ## Other Non-functional Requirements
 
-5.1 Performance Requirements
+**5.1 Performance Requirements**
 
-5.1.1 
+5.1.1 Interface Syncronize
+
+Once the user have touched on the emoji, the emoji should disappear and the speed of main character should slow down, and the score should be updated. 
 
 5.1.2
 
 5.2 Security Requirements
 
-5.3 Software Quality Attributes
+**5.3 Software Quality Attributes**
     
 5.3.1 Portability
 

@@ -32,9 +32,13 @@ This game will have one primary user class, the player. The members of this user
 
 2.4 Operating Environment
 
-The game should operating on an ARM CPU Android 5.0 platform, the user should have at least 100 MB space to install this game, and should have at least 100 MB ram to run this game.
+The game should operating on an ARM CPU Android 5.0 phone platform, the user should have at least 100 MB space to install this game, and should have at least 100 MB ram to run this game.
 
 2.5 Design and Implementation Constraints
+
+- Because we are not good at designing interface and art, so our interface will not as beautiful as other professionals.
+- We will be responsible for maintaining this game.
+- This game will only be avaliable in English, because we don't have time to translate into other language.
 
 2.6 User Documentation
 

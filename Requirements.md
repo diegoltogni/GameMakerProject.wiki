@@ -1,95 +1,179 @@
-# **Software Requirements Specification for GameMakerProject**
-## Introduction
-1.1 Purpose
+# Software Requirements Specification for Game Project
+## 1. Introduction
+#### 1.1 Purpose
 
-The purpose of this document is to enumerate the requirements needed for building our game maker project. The document describes the requirement for all components of the game maker project. The SRS document should directly lead to a feasible design for implementing the system. 
+The purpose of this document is to enumerate the requirements needed for building our game "Catch the emojis". The document describes the requirements for all components of the game project. The Software Requirements Specification's document shall directly lead to a feasible design for implementing the system. 
 
-1.2 Document Conventions
+#### 1.2 Intended Audience and Reading Suggestions
 
-In this document, font with italic has higher priority than others.
+This document is intended for the developers, testers, and help documentation writers of the game. Section one and two can be very helpful by anyone that wants a basic overview about the game. System designer shall read the full documents.
 
-1.3 Intended Audience and Reading Suggestions
+#### 1.3 Project Scope
 
-This document is intended for the developers, testers, and help documentation writers of the game maker project.Section one and two should be read by all members of the intended audience. System designer should read the full documents.
+Catch the emojis will be a very easy game to play, which you need to press only one key to play. Our goal is to create a relaxing and exciting game to waste some time playing. The idea is create a game which the concept can be further easily adapted for mobile phones.
 
-1.4 Project Scope
+#### 1.4 References 
+The resources listed below are documents on which this requirements specification is based. Clicking on the link provided will take to the desired website.
 
-Our goal is to create an easy to play game for teenagers. 
-1.5 References 
+* [Game project](https://github.com/diegoltogni/GameMakerProject/wiki/Game-Project-Proposal)
+* [Game Maker Studio documentation](http://docs.yoyogames.com)
+* [Game requirements IEEE template](http://perceval.gannon.edu/xu001/teaching/shared/sommerville/templates/srs_template.doc)
 
-## Overall Description
-2.1 Product Perspective
+## 2. Overall Description
+#### 2.1 Product Perspective
 
-The system is a new self contained system. It is not intend to replace or improve any existing project. The emoji which is an important element of our game, is from Japan, which is explained in appendix. 
+The game is a new and simple self contained system based on one-touch side-scrolling endless runner games. It is not intend to replace or improve any existing project.
 
-2.2 Product Features
+#### 2.2 Product Features
 
-This product is a game aimed for user like teenagers. We will have a cartoon style main character walking from left to the right on the screen, and there are emojis is dropping from the top of the screen. The emojis is divided into two kinds, happy and sad. If you catch the happy emoji, the speed of the character will be slow down. If you catch the sad emoji, the speed of the character will be faster. Once the character has reached the rightmost of the screen, the game is over.
+This product is a game aimed for bored people that want to waste some time and relax. We will have a cartoon style main character (a cellphone) flying from the left to the right on the screen, and the emojis are displayed accord to the screen movement. If you catch the happy emoji, something good happens and if it's a sad emoji something bad happens. Once the cellphone battery is dead, the game is over. In other words, after a certain amount of time, the game is over.
 
-2.3 User Classes and Characteristics
+The game is automatically saved on the gamer profile selected and he can spend his points to buy new emojis.
 
-This game will have one primary user class, the player. The members of this user class should be anyone who are capable to use a cell phone, and should be able to touch the screen and see the screen clearly. There are no other restricts for playing this game. 
+#### 2.3 User Classes and Characteristics
 
-2.4 Operating Environment
+This game will have one primary user class, the player. The members of this user class are anyone capable to touch the keyboard and see the screen clearly. There are no other restricts for playing this game. The game is very intuitive, since emojis are images that make reference to human feelings or well known objects.
 
-The game should operating on an ARM CPU Android 5.0 phone platform, the user should have at least 100 MB space to install this game, and should have at least 100 MB ram to run this game.
+#### 2.4 Operating Environment
 
-2.5 Design and Implementation Constraints
+The system requirements for the game will be the same as those requirements for any games created using Game Maker 8.0. This way the game must work properly on a computer with at least Windows XP, 512MB RAM and a 128MB graphic card. 
 
-- Because we are not good at designing interface and art, so our interface will not as beautiful as other professionals.
+Since the game will run as an independent executable file, it will not interact with any additional software components or applications, so it doesn't need any additional software installation.
+
+#### 2.5 Design and Implementation Constraints
+
+- Because we are not good at designing interface and art, so our interface will based on images downloaded from the internet.
 - We will be responsible for maintaining this game.
 - This game will only be avaliable in English, because we don't have time to translate into other language.
+- We are limited by the Game Maker Studio features and our short experience with the platform, so maybe we will find difficulties implementing some of the planed features.
+- Our time is limited, since we have to deliver the game on the end of the semester. This is another limitation that may result in not delivering of some of the planned features.
 
-2.6 User Documentation
+#### 2.6 User Documentation
 
-The user help file will be shipped with the game itself. And the game help file will also be available from the game website. 
+The game will be developed to be very easy to play without need of reading any kind of manual or tutorial. Anyway the game help file will be available in the game GitHub website. 
 
-2.7 Assumptions and Dependencies
+#### 2.7 Assumptions and Dependencies
 
-- On Android platform, we are using android studio as the develop tools, up to now, I have experienced some small issues with it, but I have fixed it. So we really don't know if there will be any minor issues that we cannot solve. The project will be shipped on time, if we didn't experience any issue with android studio. 
-
-- Since this is our first time developing a game for android platform, we are not sure will there be any technical issues for us. We will try our best to delivery the game.
+- We assume that Game Maker Studio and GitHub will keep being free and reliable tools, once we need both tools to develop the game and manage it.
+- We assume that Game Maker Studio tools are able to develop all the features of the game.
 
 ## System Features
 
-3.1 System Feature 1
+#### 3.1 Easy game controls
 
-3.1.1 Description and Priority
+##### 3.1.1 Description and Priority
+The player should easily and intuitively interact with the character, moving the cellphone vertically on the screen pressing a specific key on the keyboard. This is a high priority feature and part of the foundation of the game.
 
-3.1.2 Stimulus/Response Sequences
+##### 3.1.2 Use case
+| UC 01 | Moving the character |
+| ------------- |-------------|
+| Description: | A player is able to move the cellphone up by pressing the keyboard. He can keep the key pressed to keep raising the cellphone. |
+| Precondition: | The game was started and it's happening. |
+| Post-condition: | The cellphone is on the desired position.  |
+| Normal Sequence: | <ol><li>The player press the key to move the cellphone up.</li><li>The cellphone goes up.</li><li>The player release the key when the cellphone is on the desired position.</li></ol> |
+| Exception: | The character is always in the room. So, he stops to go up if he's on the top of the room. |
 
-3.1.3 Functional Requirements
+##### 3.1.3 Functional Requirements
+* REQ-1: The keyboard is working properly.
 
-## External Interface Requirements
+#### 3.2 Catch the emojis capability
 
-4.1 User Interfaces
+##### 3.2.1 Description and Priority
+When the player moves the cellphone and it touches one emoji, something good happens if it's a happy emoji and something bad happens if is a bad emoji. This is a high priority feature and part of the foundation of the game.
 
-4.2 Hardware Interfaces
+##### 3.2.2 Use case
+| UC 02 | Catching the emojis |
+| ------------- |-------------|
+| Description: | A player is able to move the cellphone towards an emoji and catch it. Different emojis may have different effects. |
+| Precondition: | The game was started and it's happening. |
+| Post-condition: | The emoji disappear from the screen and its effect is activated.  |
+| Normal Sequence: | <ol><li>The player move the cellphone towards an emoji.</li><li>The cellphone touches the emoji.</li><li>A sound plays indicating that the collision happened.</li><li>Some visual effect happens indicating that the collision happened.</li><li>The emoji disappear from the screen.</li><li>The emoji's effect is activated.</li></ol> |
 
-4.3 Software Interfaces
+##### 3.2.3 Functional Requirements
+* REQ-1: The game engine is capable to deal with the collision event.
 
-4.4 Communication Interfaces
+#### 3.3 Save and load game on profile
 
-## Other Non-functional Requirements
+##### 3.3.1 Description and Priority
+The profile status shall be automatically updated accord to the course of game. The player will not be able to load different stages of his progress. Once the game is over or crashed for any reason, the game is saved not allowing the player undo anything he did. The player can create another profile from the scratch, but he can't undo what has been done. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
 
-**5.1 Performance Requirements**
+##### 3.3.2 Use case
+| UC 03 | Saving the game |
+| ------------- |-------------|
+| Description: | Any progress or modification on the profile status has to be saved, even against the player's will. |
+| Precondition: | Some alteration in the profile status happened. |
+| Post-condition: | The player profile was updated. |
+| Normal Sequence: | <ol><li>The player do anything that change his profile status (score points, loose points).</li><li>The game is saved and there's no way back to the previous profile state.</li></ol> |
 
-5.1.1 Interface Syncronize
+| UC 04 | Loading the game |
+| ------------- |-------------|
+| Description: | Once the player selects a profile, the profile progress must be loaded. |
+| Precondition: | The profile was created. |
+| Post-condition: | The profile selected is loaded. |
+| Normal Sequence: | <ol><li>All the profiles are displayed to the player.</li><li>The player selects the profile he wants.</li><li>All the information displayed on the screen is updated with the profile's data and progress.</li></ol> |
 
-Once the user have touched on the emoji, the emoji should disappear and the speed of main character should slow down, and the score should be updated. 
+##### 3.3.3 Functional Requirements
+* REQ-1: The game engine shall be able to save the current game to a file.
+* REQ-2: The game engine shall be able to load the game from a previously saved game file.
 
-5.1.2
+#### 3.4 Buy new emojis to play with
 
-**5.2 Security Requirements**
+##### 3.4.1 Description and Priority
+There will be a market where the player can buy new emojis, with different effects on the game. For that, he needs to spend the points he accumulated playing. This is a low priority feature to try to encourage the player to keep playing and challenge him.
 
-**5.3 Software Quality Attributes**
+##### 3.4.2 Use case
+| UC 05 | Buying new emojis |
+| ------------- |-------------|
+| Description: | The player can buy new emojis to play with, from a market that shows the types of emojis available. |
+| Precondition: | The player has enough points to buy the emoji he wants. |
+| Post-condition: | The emoji purchased is enabled for the next times he plays. |
+| Normal Sequence: | <ol><li>The player selects the market option.</li><li>The player pick the emoji he wants.</li><li>The purchase confirmation is displayed.</li></ol> |
+| Exception: | If the player doesn't have money, a warning message is displayed.<br>If the emoji has already been purchased, the buying option is disabled. |
+
+##### 3.4.3 Functional Requirements
+* REQ-1: The emoji availability during the game is variable accord to the market purchases.
+
+## 4. External Interface Requirements
+
+#### 4.1 User Interfaces
+When the game is started, the last used profile is loaded and three options are displayed to the player. The first option is `Play the game`, the second option is `Emoji market` and the third one is `Change the profile`.
+
+* **Play the game**: The game starts.
+* **Emoji market**: It displays the market with the emojis the player can buy, those he already bought and how many points he has.
+* **Change the profile**: Displays the profiles available to play with.
+
+#### 4.2 Hardware Interfaces
+The game interface includes the computer itself, the screen and the keyboard. The hardware interaction is pretty simple and based on the user pressing one key in the keyboard, the computer process the key pressed signal and displays on the screen the effect of it.
+
+#### 4.3 Software Interfaces
+The only software interface that is required for this game will be a Windows Operating System.
+
+#### 4.4 Communication Interfaces
+There are no specific communications interface requirements initially since the game doesn't require internet connection. However, the profiles may be , on future versions, linked to facebook or email accounts requiring internet connection.
+
+## 5. Other Non-functional Requirements
+
+#### 5.1 Performance Requirements
+
+* **Fast loading of profiles:** The loading of a profile shall not takes more than 2 seconds.
+
+* **Unnoticeable saving process:** The saving process must be unnoticeable to the player.
+
+#### 5.2 Security Requirements
+
+* **Safe saving file:** The saving file must be safe to don't allow users to modify or delete profiles through this file.
+
+#### 5.3 Software Quality Attributes
     
-5.3.1 Portability
+* **Profile Portability:** Maybe in future versions, the user will be able to connect to your profile using the facebook or email account, making possible connect to your profile in any computer with the game installed and a internet connection.
 
-We are designed this game for android platform right now, we will consider using java2objc tools to port it to ios platform.
+* **Usability:** Usability absolutely is important for our game. We should let the player easyly understand how to play this game, even without read any kind of manual or tutorial. The game shall be intuitive and easy to play.
 
-5.3.2 Usability
+## Appendix: Glossary
 
-Usability absolutely is important for our game. We should let the user easyly understand how to play this game. Our target market is teenagers, so the goal of this is to make user feel the same feeling with fall in love with someone.
-
-## **Appendix A:Glossary**
+| Term | Definition
+| ---- | ----------
+| **Character:** | Refers to the character the player will interact with. In this case, the character is the cellphone flying on the screen.
+| **Emoji:** | Are the ideograms or smileys used in electronic messages and Web pages. Originally meaning pictograph, the word emoji literally means "picture" (_e_) + "character" (_moji_). Example: :smiley: 
+| **Endless running game:** | Endless or infinite running games are platform games in which the player character is continuously moving forward through a procedurally generated, theoretically endless game world. Game controls are limited to making the character jump, attack, or perform special actions. The object of these games is to get as far as possible before the character dies.
+| **Side-scrolling game:** | Is a 2D video game in which the gameplay action is viewed from a side-view camera angle, and the onscreen characters generally move from the left side of the screen to the right to meet an objective.

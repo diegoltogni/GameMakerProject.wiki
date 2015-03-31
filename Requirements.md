@@ -28,7 +28,9 @@ The game is a new and simple self contained system based on one-touch side-scrol
 
 This product is a game aimed for bored people that want to waste some time and relax. We will have a cartoon style main character (a cellphone) flying from the left to the right on the screen, and the emojis are displayed accord to the screen movement. If you catch the happy emoji, something good happens and if it's a sad emoji something bad happens. Once the cellphone battery is dead, the game is over. In other words, after a certain amount of time, the game is over.
 
-The game is automatically saved on the gamer profile selected and he can spend his points to buy new emojis.
+There will be a market where the player can buy new emojis, with different effects on the game. For that, he needs to spend the points he accumulated playing.
+
+The game is automatically saved on the gamer profile selected and he can spend his points to buy new emojis. The last played profile is loaded when the player starts the game.
 
 #### 2.3 User Classes and Characteristics
 
@@ -59,16 +61,16 @@ The game will be developed to be very easy to play without need of reading any k
 
 ## System Features
 
-#### 3.1 Easy game controls
+#### 3.1 Move the character
 
 ##### 3.1.1 Description and Priority
-The player should easily and intuitively interact with the character, moving the cellphone vertically on the screen pressing a specific key on the keyboard. This is a high priority feature and part of the foundation of the game.
+The player should easily interact with the character, moving the cellphone vertically on the screen. This is a high priority feature and part of the foundation of the game.
 
 ##### 3.1.2 Use case
 | UC 01 | Moving the character |
 | ------------- |-------------|
 | Description: | A player is able to move the cellphone up by pressing the keyboard. He can keep the key pressed to keep raising the cellphone. |
-| Precondition: | The game was started and it's happening. |
+| Precondition: | The player wants to avoid or move towards a emoji. |
 | Post-condition: | The cellphone is on the desired position.  |
 | Normal Sequence: | <ol><li>The player press the key to move the cellphone up.</li><li>The cellphone goes up.</li><li>The player release the key when the cellphone is on the desired position.</li></ol> |
 | Exception: | The character is always in the room. So, he stops to go up if he's on the top of the room. |
@@ -79,33 +81,33 @@ The player should easily and intuitively interact with the character, moving the
 #### 3.2 Catch the emojis capability
 
 ##### 3.2.1 Description and Priority
-When the player moves the cellphone and it touches one emoji, something good happens if it's a happy emoji and something bad happens if is a bad emoji. This is a high priority feature and part of the foundation of the game.
+The player shall be able to touch emojis and activate theirs effects on the game. This is a high priority feature and part of the foundation of the game.
 
 ##### 3.2.2 Use case
 | UC 02 | Catching the emojis |
 | ------------- |-------------|
 | Description: | A player is able to move the cellphone towards an emoji and catch it. Different emojis may have different effects. |
-| Precondition: | The game was started and it's happening. |
+| Precondition: | The character is about to touch the emoji. |
 | Post-condition: | The emoji disappear from the screen and its effect is activated.  |
 | Normal Sequence: | <ol><li>The player move the cellphone towards an emoji.</li><li>The cellphone touches the emoji.</li><li>A sound plays indicating that the collision happened.</li><li>Some visual effect happens indicating that the collision happened.</li><li>The emoji disappear from the screen.</li><li>The emoji's effect is activated.</li></ol> |
 
 ##### 3.2.3 Functional Requirements
 * REQ-1: The game engine is capable to deal with the collision event.
 
-#### 3.3 Save and load game on profile
+#### 3.3 Save and load profile
 
 ##### 3.3.1 Description and Priority
-The profile status shall be automatically updated accord to the course of game. The player will not be able to load different stages of his progress. Once the game is over or crashed for any reason, the game is saved not allowing the player undo anything he did. The player can create another profile from the scratch, but he can't undo what has been done. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
+The profile status shall be automatically updated and the player can create another profile from the scratch, but he can't undo what has been done. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
 
 ##### 3.3.2 Use case
-| UC 03 | Saving the game |
+| UC 03 | Saving the profile |
 | ------------- |-------------|
 | Description: | Any progress or modification on the profile status has to be saved, even against the player's will. |
-| Precondition: | Some alteration in the profile status happened. |
+| Precondition: | The player just finished playing a game, or just bought a new emoji. |
 | Post-condition: | The player profile was updated. |
-| Normal Sequence: | <ol><li>The player do anything that change his profile status (score points, loose points).</li><li>The game is saved and there's no way back to the previous profile state.</li></ol> |
+| Normal Sequence: | <ol><li>The player finishes a game or buy a new emoji.</li><li>The game is saved and there's no way back to the previous profile state.</li></ol> |
 
-| UC 04 | Loading the game |
+| UC 04 | Loading the profile |
 | ------------- |-------------|
 | Description: | Once the player selects a profile, the profile progress must be loaded. |
 | Precondition: | The profile was created. |
@@ -119,7 +121,7 @@ The profile status shall be automatically updated accord to the course of game. 
 #### 3.4 Buy new emojis to play with
 
 ##### 3.4.1 Description and Priority
-There will be a market where the player can buy new emojis, with different effects on the game. For that, he needs to spend the points he accumulated playing. This is a low priority feature to try to encourage the player to keep playing and challenge him.
+The player shall be able to spend points and buy new emojis to play with. This is a low priority feature to try to encourage the player to keep playing and challenge him.
 
 ##### 3.4.2 Use case
 | UC 05 | Buying new emojis |

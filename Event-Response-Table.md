@@ -1,10 +1,12 @@
 
-| Event | System State | Response |
-| ---------------- | -------------------- | ----------------- |
-| User Press Up arrow key | character moving down | character move up with certain speed |
-| User Press Start Game Button from the start screen | System showing start screen and waiting for user input | System will enter to another screen which is the game palying screen and the game will start play |
-| Character collision with emojis | character move to right and emoji move to left | emoji disappear and use get score for collision, 1 for good emoji and -1 for bad emoji |
-| User press on pause button | the game is playing | game will pause and with a menu include resume button and market button |
-| User press on Market button | System waiting user input for further activity | System enter the market screen |
-| User press change profile button | System showing start screen and waiting for user input | System prompt a dropdown list which shows a list of created user profile and the last one will be called new |
-| User press quit button | System showing start screen and waiting for user input | System quit game, program terminate |
+| Section | Event | System State | Response |
+| --------------- | ---------------- | -------------------- | ----------------- |
+| Event 1 | User Press Start Game Button from the start screen | System showing start screen and waiting for user input | System will enter to another screen which is the game palying screen and the game will start play |
+| Event 1.1 | User Press Up arrow key | character moving down | character move up with certain speed |
+| Event 1.2 | Character collision with emojis | character move to right and emoji move to left | emoji disappear and use get score for collision, 1 for good emoji and -1 for bad emoji |
+|Event 1.3 | User press on pause button | the game is playing | game will pause and with a menu include resume button and market button |
+| Event 1.3.1 | User press on Market button | System waiting user input for further activity | System enter the market screen |
+| Event 1.3.1.1 | User press unlock button on the market screen | System showing the emoji the user can unlock and the gold needed for unlock this emoji | Emoji in the market will be grey and unlock button will change text to unlocked, emoji will appear in the game |
+| Event 1.3.2 | User press on resume button | System showing resume and market button, waiting for user input | System go back to the game screen |
+| Event 2 | User press change profile button | System showing start screen and waiting for user input | System prompt a dropdown list which shows a list of created user profile and the last one will be called new |
+| Event 3 | User press quit button | System showing start screen and waiting for user input | System quit game, program terminate |

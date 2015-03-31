@@ -30,7 +30,7 @@ This product is a game aimed for bored people that want to waste some time and r
 
 There will be a market where the player can buy new emojis, with different effects on the game. For that, he needs to spend the points he accumulated playing.
 
-The game is automatically saved on the gamer profile selected and he can spend his points to buy new emojis. The last played profile is loaded when the player starts the game.
+The game progress is automatically saved on the gamer profile selected and he can spend his points to buy new emojis. The last played profile is loaded when the player starts the game.
 
 #### 2.3 User Classes and Characteristics
 
@@ -105,7 +105,7 @@ The profile status shall be automatically updated and the player can create anot
 | Description: | Any progress or modification on the profile status has to be saved, even against the player's will. |
 | Precondition: | The player just finished playing a game, or just bought a new emoji. |
 | Post-condition: | The player profile was updated. |
-| Normal Sequence: | <ol><li>The player finishes a game or buy a new emoji.</li><li>The game is saved and there's no way back to the previous profile state.</li></ol> |
+| Normal Sequence: | <ol><li>The player finishes a game or buy a new emoji.</li><li>The game progress is saved and there's no way back to the previous profile state.</li></ol> |
 
 | UC 04 | Loading the profile |
 | ------------- |-------------|
@@ -115,8 +115,8 @@ The profile status shall be automatically updated and the player can create anot
 | Normal Sequence: | <ol><li>All the profiles are displayed to the player.</li><li>The player selects the profile he wants.</li><li>All the information displayed on the screen is updated with the profile's data and progress.</li></ol> |
 
 ##### 3.3.3 Functional Requirements
-* REQ-1: The game engine shall be able to save the current game to a file.
-* REQ-2: The game engine shall be able to load the game from a previously saved game file.
+* REQ-1: The game engine shall be able to save the current profile to a file.
+* REQ-2: The game engine shall be able to load the game from a previously saved profile file.
 
 #### 3.4 Buy new emojis to play with
 

@@ -1,29 +1,32 @@
 ### Move the character
 | Event | System State | Response |
 | ----- | ------------ | -------- |
-| User presses up arrow key | Character moving down or at the bottom of the screen | Character goes up |
-| User releases up arrow key | Character moving up or at the top of the screen | Character goes down |
-
+| Player presses up arrow key | Downward vertical acceleration or character at the bottom of the screen | 1. Changes the vertical direction of the acceleration to up<br>2. Assign a positive value to the vertical speed, if it's zero |
+| Player releases up arrow key | Upward vertical acceleration or character at the top of the screen | 1. Changes the vertical direction of the acceleration to down<br>2. Assign a positive value to the vertical speed, if it's zero |
+| The character reaches the top of the screen | Positive upward vertical acceleration | 1. Assign zero to the vertical speed<br>2. Assign zero to vertical acceleration |
+| The character reaches the bottom of the screen | Positive downward vertical acceleration | 1. Assign zero to the vertical speed<br>2. Assign zero to vertical acceleration |
 
 ### Catch the emojis capability
+| Event | System State | Response |
+| ----- | ------------ | -------- |
+| Character touches the emoji | Character moving towards the emoji | 1. The emoji disappear<br>2. A sound plays<br>3. Some visual effect happens<br>4. The emoji disappear from the screen<br>5. The emoji's effect is activated |
+| Character avoids the emoji | Character moving away from the emoji | 1. The emoji doesn't touch the character<br>2. The emoji keeps moving, from right to left<br>3. The emoji disappear from the screen |
 
-### Save and load profile
+
+### Save the profile
+| Event | System State | Response |
+| ----- | ------------ | -------- |
+| The player buys a new emoji | Player is in the emoji market screen | 1. The new emoji is unlocked<br>2. The game progress is saved on the current profile saving file<br>3. The purchase confirmation is displayed. |
+| The player finishes to play a game | Game is about to being finished | 1. The score is displayed<br>2. The current score is added to the current profile's score<br>3. The game progress is saved on the current profile saving file |
+| The player creates a new profile | The load screen is being displayed | 1. The score is set to zero<br>2. All the emojis at the market are locked<br>3. The user types the name of the new profile<br>4. The new profile is saved to a file |
+
+### Load the profile
+| Event | System State | Response |
+| ----- | ------------ | -------- |
+| The game is initialized | Initializing the system | 1. The last played profile is loaded<br>2. The score is updated accord to the profile<br>3. The emojis available are updated accord to the profile |
+| The player selects another profile | The load screen is being displayed | 1. The profile saving file is loaded<br>2. The score is updated accord to the profile<br>3. The emojis available are updated accord to the profile |
+
 ### Buy new emojis to play with
-
-
-
-| Section | Event | System State | Response |
-| --------------- | ---------------- | -------------------- | ----------------- |
-
-| Event 1.1 | User Press Up arrow key | character moving down | character move up with certain speed |
-| Event 1.2 | Character collision with emojis | character move to right and emoji move to left | emoji disappear and use get score for collision, 1 for good emoji and -1 for bad emoji |
-|Event 1.3 | User press on pause button | the game is playing | game will pause and with a menu include resume button and market button |
-| Event 1.3.1 | User press on Market button | System waiting user input for further activity | System enter the market screen |
-| Event 1.3.1.1 | User press unlock button on the market screen | System showing the emoji the user can unlock and the gold needed for unlock this emoji | Emoji in the market will be grey and unlock button will change text to unlocked, emoji will appear in the game |
-| Event 1.3.2 | User press on resume button | System showing resume and market button, waiting for user input | System go back to the game screen |
-| Event 1.4 | user score reached 100 | System showing the game screen and game is playing | User get 1 gold, the status bar will change gold value from 0 to 1 |
-| Event 1.5 | User's health status reached 0 | System showing the game screen and game is playing | System pop up "Game Over" text and below is two button, restart button and quit button |
-| Event 1.5.1 | User press restart button | System showing gameover screen and restart button quit button, waiting for user input | Game start, goes back to event 1 |
-| Event 1.5.2 | User press quit button | System showing gameover screen and restart button quit button, waiting for user input | Game quit, same as event 3 |
-| Event 2 | User press change profile button | System showing start screen and waiting for user input | System prompt a dropdown list which shows a list of created user profile and the last one will be called new |
-| Event 3 | User press quit button | System showing start screen and waiting for user input | System quit game, program terminate |
+| Event | System State | Response |
+| ----- | ------------ | -------- |
+| The player buys a new emoji | Player is in the emoji market screen | 1. The new emoji is unlocked<br>2. The game progress is saved on the current profile saving file<br>3. The purchase confirmation is displayed |

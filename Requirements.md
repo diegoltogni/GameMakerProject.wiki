@@ -113,7 +113,7 @@ The profile status shall be automatically updated and the player can create anot
 #### 3.4 Load the profile
 
 ##### 3.4.1 Description and Priority
-The user should be able to switch between the created profiles. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
+The player should be able to switch between the created profiles. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
 
 ##### 3.4.2 Use case
 | UC 04 | Loading the profile |
@@ -153,7 +153,7 @@ When the game is started, the last used profile is loaded and three options are 
 * **Change the profile**: Displays the profiles available to play with.
 
 #### 4.2 Hardware Interfaces
-The game interface includes the computer itself, the screen and the keyboard. The hardware interaction is pretty simple and based on the user pressing one key in the keyboard, the computer process the key pressed signal and displays on the screen the effect of it.
+The game interface includes the computer itself, the screen and the keyboard. The hardware interaction is pretty simple and based on the player pressing one key in the keyboard, the computer process the key pressed signal and displays on the screen the effect of it.
 
 #### 4.3 Software Interfaces
 The only software interface that is required for this game will be a Windows Operating System.
@@ -171,11 +171,11 @@ There are no specific communications interface requirements initially since the 
 
 #### 5.2 Security Requirements
 
-* **Safe saving file:** The saving file must be safe to don't allow users to modify or delete profiles through this file.
+* **Safe saving file:** The saving file must be safe to don't allow players to modify or delete profiles through this file.
 
 #### 5.3 Software Quality Attributes
     
-* **Profile Portability:** Maybe in future versions, the user will be able to connect to your profile using the facebook or email account, making possible connect to your profile in any computer with the game installed and a internet connection.
+* **Profile Portability:** Maybe in future versions, the player will be able to connect to your profile using the facebook or email account, making possible connect to your profile in any computer with the game installed and a internet connection.
 
 * **Usability:** Usability absolutely is important for our game. We should let the player easyly understand how to play this game, even without read any kind of manual or tutorial. The game shall be intuitive and easy to play.
 

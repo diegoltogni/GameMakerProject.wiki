@@ -97,7 +97,7 @@ The player shall be able to touch emojis and activate theirs effects on the game
 #### 3.3 Save and load profile
 
 ##### 3.3.1 Description and Priority
-The profile status shall be automatically updated and the player can create another profile from the scratch, but he can't undo what has been done. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
+The profile status shall be automatically updated and the player can create another profile from the scratch. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
 
 ##### 3.3.2 Use case
 | UC 03 | Saving the profile |
@@ -107,6 +107,15 @@ The profile status shall be automatically updated and the player can create anot
 | Post-condition: | The player profile was updated. |
 | Normal Sequence: | <ol><li>The player finishes a game or buy a new emoji.</li><li>The game progress is saved and there's no way back to the previous profile state.</li></ol> |
 
+##### 3.3.3 Functional Requirements
+* REQ-1: The game engine shall be able to save the current profile to a file.
+
+#### 3.4 Load profile
+
+##### 3.4.1 Description and Priority
+The user should be able to switch between the created profiles. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
+
+##### 3.4.2 Use case
 | UC 04 | Loading the profile |
 | ------------- |-------------|
 | Description: | Once the player selects a profile, the profile progress must be loaded. |
@@ -114,16 +123,15 @@ The profile status shall be automatically updated and the player can create anot
 | Post-condition: | The profile selected is loaded. |
 | Normal Sequence: | <ol><li>All the profiles are displayed to the player.</li><li>The player selects the profile he wants.</li><li>All the information displayed on the screen is updated with the profile's data and progress.</li></ol> |
 
-##### 3.3.3 Functional Requirements
-* REQ-1: The game engine shall be able to save the current profile to a file.
-* REQ-2: The game engine shall be able to load the game from a previously saved profile file.
+##### 3.4.3 Functional Requirements
+* REQ-1: The game engine shall be able to load the game from a previously saved profile file.
 
-#### 3.4 Buy new emojis to play with
+#### 3.5 Buy new emojis to play with
 
-##### 3.4.1 Description and Priority
+##### 3.5.1 Description and Priority
 The player shall be able to spend points and buy new emojis to play with. This is a low priority feature to try to encourage the player to keep playing and challenge him.
 
-##### 3.4.2 Use case
+##### 3.5.2 Use case
 | UC 05 | Buying new emojis |
 | ------------- |-------------|
 | Description: | The player can buy new emojis to play with, from a market that shows the types of emojis available. |
@@ -132,7 +140,7 @@ The player shall be able to spend points and buy new emojis to play with. This i
 | Normal Sequence: | <ol><li>The player selects the market option.</li><li>The player pick the emoji he wants.</li><li>The purchase confirmation is displayed.</li></ol> |
 | Exception: | If the player doesn't have money, a warning message is displayed.<br>If the emoji has already been purchased, the buying option is disabled. |
 
-##### 3.4.3 Functional Requirements
+##### 3.5.3 Functional Requirements
 * REQ-1: The emoji availability during the game is variable accord to the market purchases.
 
 ## 4. External Interface Requirements

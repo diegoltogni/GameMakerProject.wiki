@@ -1,7 +1,20 @@
+### Move the character
+| Event | System State | Response |
+| ----- | ------------ | -------- |
+| User presses up arrow key | Character moving down or at the bottom of the screen | Character goes up |
+| User releases up arrow key | Character moving up or at the top of the screen | Character goes down |
+
+
+### Catch the emojis capability
+
+### Save and load profile
+### Buy new emojis to play with
+
+
 
 | Section | Event | System State | Response |
 | --------------- | ---------------- | -------------------- | ----------------- |
-| Event 1 | User Press Start Game Button from the start screen | System showing start screen and waiting for user input | System will enter to another screen which is the game palying screen and the game will start play |
+
 | Event 1.1 | User Press Up arrow key | character moving down | character move up with certain speed |
 | Event 1.2 | Character collision with emojis | character move to right and emoji move to left | emoji disappear and use get score for collision, 1 for good emoji and -1 for bad emoji |
 |Event 1.3 | User press on pause button | the game is playing | game will pause and with a menu include resume button and market button |

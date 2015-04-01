@@ -94,7 +94,7 @@ The player shall be able to touch emojis and activate theirs effects on the game
 ##### 3.2.3 Functional Requirements
 * REQ-1: The game engine is capable to deal with the collision event.
 
-#### 3.3 Save and load profile
+#### 3.3 Save the profile
 
 ##### 3.3.1 Description and Priority
 The profile status shall be automatically updated and the player can create another profile from the scratch. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
@@ -110,7 +110,7 @@ The profile status shall be automatically updated and the player can create anot
 ##### 3.3.3 Functional Requirements
 * REQ-1: The game engine shall be able to save the current profile to a file.
 
-#### 3.4 Load profile
+#### 3.4 Load the profile
 
 ##### 3.4.1 Description and Priority
 The user should be able to switch between the created profiles. This is a medium priority feature and is necessary for the properly implementation of the emoji market.
